@@ -1,8 +1,8 @@
 {
   "resourceType" : "Bundle",
-  "id" : "0fcf862b-cf42-4689-b1f1-41a48f168d6a",
+  "id" : "69246833-9662-48b0-9a57-b99cd778039f",
   "meta" : {
-    "lastUpdated" : "2026-11-25T10:11:02.972-03:00"
+    "lastUpdated" : "2026-11-30T10:41:34.937-03:00"
   },
   "type" : "collection",
   "entry" : [{
@@ -29,8 +29,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:2bd7ceb1-5cf2-427f-8b8c-09f6ecdb42d8",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:4cbc40fb-3bb0-4f3e-b36a-be293cde5c4e",
+        "timestamp" : "2026-11-30T10:44:05-03:00",
         "total" : 4551,
         "offset" : 0,
         "parameter" : [{
@@ -5112,8 +5112,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:2bd7ceb1-5cf2-427f-8b8c-09f6ecdb42d8",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:4cbc40fb-3bb0-4f3e-b36a-be293cde5c4e",
+        "timestamp" : "2026-11-30T10:44:05-03:00",
         "total" : 4551,
         "offset" : 0,
         "parameter" : [{
@@ -10198,8 +10198,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:08af2f90-b514-4d6f-89d4-eabdbe77eac5",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:b2ddcfd0-2226-4403-9418-51a5744a3654",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 14230,
         "offset" : 0,
         "parameter" : [{
@@ -15252,8 +15252,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:08af2f90-b514-4d6f-89d4-eabdbe77eac5",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:b2ddcfd0-2226-4403-9418-51a5744a3654",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 14230,
         "offset" : 0,
         "parameter" : [{
@@ -20303,8 +20303,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:2f39eb0b-81a6-4719-8d17-e0675c24ea50",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:6a07389b-1c14-4527-9be7-c593492b6769",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -20389,8 +20389,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:2f39eb0b-81a6-4719-8d17-e0675c24ea50",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:6a07389b-1c14-4527-9be7-c593492b6769",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -20475,8 +20475,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:dc95f1ba-ef3f-4229-a74a-54a6cc009506",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:8beb21d0-8ba7-449a-8143-4f67d21c301c",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -20559,8 +20559,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:dc95f1ba-ef3f-4229-a74a-54a6cc009506",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:8beb21d0-8ba7-449a-8143-4f67d21c301c",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -20646,8 +20646,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f4c4319c-8580-49f7-bac1-2c71dbfb1c6e",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:2a535114-53ed-40c4-b497-7031a05490cd",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -20710,8 +20710,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f4c4319c-8580-49f7-bac1-2c71dbfb1c6e",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:2a535114-53ed-40c4-b497-7031a05490cd",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -20774,8 +20774,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:93d4db58-4dc4-40ad-b31e-fc26b955d8bf",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:87b78f79-66b4-4aff-94e5-c6437161a3ea",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -20838,8 +20838,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:93d4db58-4dc4-40ad-b31e-fc26b955d8bf",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:87b78f79-66b4-4aff-94e5-c6437161a3ea",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -20899,8 +20899,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8a1b6b6c-d49c-4351-8958-66348ac84cd0",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:ab10ef0b-dec1-4c69-a802-f9a991dfe12e",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -20969,8 +20969,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8a1b6b6c-d49c-4351-8958-66348ac84cd0",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:ab10ef0b-dec1-4c69-a802-f9a991dfe12e",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -21042,8 +21042,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:e754e3d6-ca90-4081-8f6d-e4a79de082bc",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:bb9933f0-5849-4485-b543-3c0d8835c127",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -21105,8 +21105,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:e754e3d6-ca90-4081-8f6d-e4a79de082bc",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:bb9933f0-5849-4485-b543-3c0d8835c127",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -21168,8 +21168,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8c8dd739-df2e-4b69-8a12-1af265ea5063",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:83ee7c35-b689-4276-b2c4-fcf2e7ad8a68",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -21231,8 +21231,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8c8dd739-df2e-4b69-8a12-1af265ea5063",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:83ee7c35-b689-4276-b2c4-fcf2e7ad8a68",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -21291,8 +21291,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8b5b212b-daa0-4cd7-83f5-a02294c1d7fb",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:530bab4f-27a9-4bc1-8e0d-b1ed23c425a1",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -21356,8 +21356,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8b5b212b-daa0-4cd7-83f5-a02294c1d7fb",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:530bab4f-27a9-4bc1-8e0d-b1ed23c425a1",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -21421,8 +21421,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4ce6e1ee-ed94-4264-966c-33cca759d913",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:f9fa09e8-9e6f-4664-8454-6a6f5ea89e19",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -21496,8 +21496,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4ce6e1ee-ed94-4264-966c-33cca759d913",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:f9fa09e8-9e6f-4664-8454-6a6f5ea89e19",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -21571,8 +21571,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b2c27261-f49e-43fa-8bd3-c5b298c337ab",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:f197d367-c1f0-429e-ab1e-dd5fdfe64ffc",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -21666,8 +21666,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b2c27261-f49e-43fa-8bd3-c5b298c337ab",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:f197d367-c1f0-429e-ab1e-dd5fdfe64ffc",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -21761,8 +21761,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:e343c3a4-1044-40d3-a0b7-23ca35520e22",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:c49b63c0-f35d-46d4-9ef7-1d40f31e77e6",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -21822,8 +21822,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:e343c3a4-1044-40d3-a0b7-23ca35520e22",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:c49b63c0-f35d-46d4-9ef7-1d40f31e77e6",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -21883,8 +21883,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8f8a65ff-7381-431e-91c8-f5ce27faeaaa",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:2e4899ac-f6fe-4cce-9fae-c0cf67305dd8",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -21964,8 +21964,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8f8a65ff-7381-431e-91c8-f5ce27faeaaa",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:2e4899ac-f6fe-4cce-9fae-c0cf67305dd8",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -22045,8 +22045,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b8a73336-50c1-4b81-8be3-40058c85de97",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:09c14101-078d-4b4f-99b7-021f490e05bd",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -22110,8 +22110,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b8a73336-50c1-4b81-8be3-40058c85de97",
-        "timestamp" : "2026-11-25T10:12:33-03:00",
+        "identifier" : "urn:uuid:09c14101-078d-4b4f-99b7-021f490e05bd",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -22175,8 +22175,8 @@
       }],
       "immutable" : true,
       "expansion" : {
-        "identifier" : "urn:uuid:fba45279-22f4-4ac7-be59-a9af8836e6d4",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:d8449499-15ba-4f25-b62d-c1abccbb877a",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -22265,8 +22265,8 @@
       }],
       "immutable" : true,
       "expansion" : {
-        "identifier" : "urn:uuid:fba45279-22f4-4ac7-be59-a9af8836e6d4",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:d8449499-15ba-4f25-b62d-c1abccbb877a",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -22358,8 +22358,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:2a926697-e3c3-4b43-8009-a2ea6bf62e78",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:6bd55b1e-c068-429a-bcb1-70310fb8267f",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -22452,8 +22452,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:2a926697-e3c3-4b43-8009-a2ea6bf62e78",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:6bd55b1e-c068-429a-bcb1-70310fb8267f",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -22543,8 +22543,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:dbfcbb5b-3943-4561-8f0a-e97d445a4072",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:bf276d97-b06a-44bb-a5e1-d96276872fae",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -22623,8 +22623,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:dbfcbb5b-3943-4561-8f0a-e97d445a4072",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:bf276d97-b06a-44bb-a5e1-d96276872fae",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -22703,8 +22703,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:16950c18-fcc1-4581-81e3-3dde75675d66",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:4ff4086a-2bbc-411a-9e53-313ca2078681",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -22774,8 +22774,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:16950c18-fcc1-4581-81e3-3dde75675d66",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:4ff4086a-2bbc-411a-9e53-313ca2078681",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -22848,8 +22848,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3ea5eb3d-fcab-4eca-a29d-fd69d4f36c8f",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:09e250eb-1829-4b29-b551-e4d246997543",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -22911,8 +22911,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3ea5eb3d-fcab-4eca-a29d-fd69d4f36c8f",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:09e250eb-1829-4b29-b551-e4d246997543",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -22974,8 +22974,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:e74778f2-16fb-45e4-96a8-98e9d4356619",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:9c760cdd-612a-4c9b-b54c-14f2ccd337ed",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -23058,8 +23058,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:e74778f2-16fb-45e4-96a8-98e9d4356619",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:9c760cdd-612a-4c9b-b54c-14f2ccd337ed",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -23142,8 +23142,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:c2c9ca1c-6754-4e6a-8724-bb27aa8bec38",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:dd0ae6be-67c6-4e9c-8d96-e1f576f2afdc",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -23246,8 +23246,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:c2c9ca1c-6754-4e6a-8724-bb27aa8bec38",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:dd0ae6be-67c6-4e9c-8d96-e1f576f2afdc",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -23350,8 +23350,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:65adb738-0c0b-40d7-bd9a-0384ef4a1f98",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:a4633a49-bb18-473e-96c5-b674972f37ba",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -23449,8 +23449,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:65adb738-0c0b-40d7-bd9a-0384ef4a1f98",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:a4633a49-bb18-473e-96c5-b674972f37ba",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -23544,8 +23544,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:afaa0efc-d58d-4f4b-b0a5-7f8b8719c9da",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:ca3d0cf5-9fd5-47db-a03a-9f9a6c22d73f",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -23599,8 +23599,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:afaa0efc-d58d-4f4b-b0a5-7f8b8719c9da",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:ca3d0cf5-9fd5-47db-a03a-9f9a6c22d73f",
+        "timestamp" : "2026-11-30T10:44:06-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -23658,8 +23658,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:76a6aabf-b1e8-42b9-be6d-2c8ddfd2a918",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:414b6674-d8ee-4a39-ae26-8fe91422bb64",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -23762,8 +23762,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:76a6aabf-b1e8-42b9-be6d-2c8ddfd2a918",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:414b6674-d8ee-4a39-ae26-8fe91422bb64",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -23866,8 +23866,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:25fb950f-148e-4e67-9465-59456b4ac329",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:b1c5e0a7-362e-408a-b523-10c1c03a3773",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 2714,
         "offset" : 0,
         "parameter" : [{
@@ -28920,8 +28920,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:25fb950f-148e-4e67-9465-59456b4ac329",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:b1c5e0a7-362e-408a-b523-10c1c03a3773",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 2714,
         "offset" : 0,
         "parameter" : [{
@@ -33963,17 +33963,6 @@
       "status" : "active",
       "experimental" : false,
       "date" : "2022-05-23T08:50:09.8385573+00:00",
-      "contact" : [{
-        "name" : "Ministério da Saúde do Brasil",
-        "telecom" : [{
-          "system" : "url",
-          "value" : "http://www.saude.gov.br"
-        },
-        {
-          "system" : "email",
-          "value" : "cgiis.datasus@saude.gov.br"
-        }]
-      }],
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -33982,8 +33971,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:554b512b-cb6c-4519-9723-8236ccb43ca1",
-        "timestamp" : "2026-11-24T19:14:59.108Z",
+        "identifier" : "urn:uuid:788030fd-37d8-4f5b-b5b4-6d2a9e429e96",
+        "timestamp" : "2026-11-30T13:44:07.329Z",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -34035,17 +34024,6 @@
       "status" : "active",
       "experimental" : false,
       "date" : "2022-05-23T08:50:09.8385573+00:00",
-      "contact" : [{
-        "name" : "Ministério da Saúde do Brasil",
-        "telecom" : [{
-          "system" : "url",
-          "value" : "http://www.saude.gov.br"
-        },
-        {
-          "system" : "email",
-          "value" : "cgiis.datasus@saude.gov.br"
-        }]
-      }],
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -34054,8 +34032,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:554b512b-cb6c-4519-9723-8236ccb43ca1",
-        "timestamp" : "2026-11-24T19:14:59.108Z",
+        "identifier" : "urn:uuid:788030fd-37d8-4f5b-b5b4-6d2a9e429e96",
+        "timestamp" : "2026-11-30T13:44:07.329Z",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -34118,8 +34096,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:ba529810-b000-4b54-989c-6100ecd3f277",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:bf863c14-fff1-4a5b-a19b-9cbea9b8f8de",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -34221,8 +34199,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:ba529810-b000-4b54-989c-6100ecd3f277",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:bf863c14-fff1-4a5b-a19b-9cbea9b8f8de",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -34321,8 +34299,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:462a452b-ea1d-476f-abd5-504b42dbbd2a",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:204d38cb-d182-4707-b7fa-0e2081881c7a",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -34413,8 +34391,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:462a452b-ea1d-476f-abd5-504b42dbbd2a",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:204d38cb-d182-4707-b7fa-0e2081881c7a",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -34508,8 +34486,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:17fa6238-5b53-4f57-868d-22728180b14f",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:c0fba927-4636-4938-8b91-7180db721dc0",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -34572,8 +34550,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:17fa6238-5b53-4f57-868d-22728180b14f",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:c0fba927-4636-4938-8b91-7180db721dc0",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -34636,8 +34614,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:ac35b7a4-a9ae-4f7e-bb37-e2b3c0692205",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:d4313bbc-5f94-4ae4-81d0-38ea72d0ecd1",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 14916,
         "offset" : 0,
         "parameter" : [{
@@ -39694,8 +39672,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:ac35b7a4-a9ae-4f7e-bb37-e2b3c0692205",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:d4313bbc-5f94-4ae4-81d0-38ea72d0ecd1",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 14916,
         "offset" : 0,
         "parameter" : [{
@@ -44752,8 +44730,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:241b8b26-b181-48cc-a663-78bd2a60e601",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:e19934d4-7b7c-4412-95b8-073d5dde6371",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -44831,8 +44809,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:241b8b26-b181-48cc-a663-78bd2a60e601",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:e19934d4-7b7c-4412-95b8-073d5dde6371",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -44910,8 +44888,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:d5b7b4f2-f635-407c-b3a0-395e311d20e8",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:67c7d90c-132c-4398-8bd5-2894523e1764",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 55698,
         "offset" : 0,
         "parameter" : [{
@@ -49968,8 +49946,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:d5b7b4f2-f635-407c-b3a0-395e311d20e8",
-        "timestamp" : "2026-11-25T10:12:34-03:00",
+        "identifier" : "urn:uuid:67c7d90c-132c-4398-8bd5-2894523e1764",
+        "timestamp" : "2026-11-30T10:44:07-03:00",
         "total" : 55698,
         "offset" : 0,
         "parameter" : [{
@@ -55027,8 +55005,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:aa66cdfe-bb18-4c40-bf21-bb515d7a252f",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:29c63f58-c7b0-4f54-acc9-a90da93c50c7",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 28,
         "offset" : 0,
         "parameter" : [{
@@ -55222,8 +55200,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:aa66cdfe-bb18-4c40-bf21-bb515d7a252f",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:29c63f58-c7b0-4f54-acc9-a90da93c50c7",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 28,
         "offset" : 0,
         "parameter" : [{
@@ -55416,8 +55394,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b5c86baf-cbff-410a-97c8-5f2659721eac",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:824ac441-6415-4f06-abea-b7d19d0ac1bb",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -55495,8 +55473,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b5c86baf-cbff-410a-97c8-5f2659721eac",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:824ac441-6415-4f06-abea-b7d19d0ac1bb",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -55571,8 +55549,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:fe6526a5-1c00-4f0b-ab78-6fa7ef3755fc",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:2181920d-a380-4dbf-b68c-92affe0aaeb1",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -55637,8 +55615,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:fe6526a5-1c00-4f0b-ab78-6fa7ef3755fc",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:2181920d-a380-4dbf-b68c-92affe0aaeb1",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -55706,8 +55684,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:26642ee0-dec8-4c1d-a8e4-7d39dc595de5",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:2230cd99-893c-4757-9dc8-eb9c8df4d3e3",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 32610,
         "offset" : 0,
         "parameter" : [{
@@ -60776,8 +60754,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:26642ee0-dec8-4c1d-a8e4-7d39dc595de5",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:2230cd99-893c-4757-9dc8-eb9c8df4d3e3",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 32610,
         "offset" : 0,
         "parameter" : [{
@@ -65843,8 +65821,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4dd61625-8949-425f-9a79-5acd42a6f232",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:50c4e64c-b99d-45b5-af87-a4e7c958b682",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -65914,8 +65892,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4dd61625-8949-425f-9a79-5acd42a6f232",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:50c4e64c-b99d-45b5-af87-a4e7c958b682",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -65985,8 +65963,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:9f146e83-5cfd-488b-9c08-3f5443f9f201",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:2233d8d6-84c9-45c2-840d-eaabe3189f2b",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -66041,8 +66019,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:9f146e83-5cfd-488b-9c08-3f5443f9f201",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:2233d8d6-84c9-45c2-840d-eaabe3189f2b",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -66101,8 +66079,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:41427227-2774-40e0-bb1c-a7a8b1cc4cb8",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:908c7e13-eb72-4f68-8a15-6a007e2ad7dc",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -66201,8 +66179,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:41427227-2774-40e0-bb1c-a7a8b1cc4cb8",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:908c7e13-eb72-4f68-8a15-6a007e2ad7dc",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 9,
         "offset" : 0,
         "parameter" : [{
@@ -66300,8 +66278,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:61344334-b76f-400a-b72a-a2dc88261c01",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:fe227429-1881-4eea-86bb-bac681a97204",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -66359,8 +66337,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:61344334-b76f-400a-b72a-a2dc88261c01",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:fe227429-1881-4eea-86bb-bac681a97204",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -66415,8 +66393,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:335091bb-ab85-46fb-a714-a86140ffd4ad",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:6886d2e4-1c23-4b59-9ca8-2095d62c5c31",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 23,
         "offset" : 0,
         "parameter" : [{
@@ -66576,8 +66554,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:335091bb-ab85-46fb-a714-a86140ffd4ad",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:6886d2e4-1c23-4b59-9ca8-2095d62c5c31",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 23,
         "offset" : 0,
         "parameter" : [{
@@ -66741,8 +66719,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:14e0350f-ff2a-45c1-bdfe-5d0f94182ad0",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:04d2dce3-30e2-4dbf-b28b-47471448b16a",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -66846,8 +66824,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:14e0350f-ff2a-45c1-bdfe-5d0f94182ad0",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:04d2dce3-30e2-4dbf-b28b-47471448b16a",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -66950,8 +66928,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:d5b6bbe2-40b0-4a0b-a79d-96611b4870e8",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:35e737a9-44b3-499c-83b9-8ec3dc58f40f",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -67019,8 +66997,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:d5b6bbe2-40b0-4a0b-a79d-96611b4870e8",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:35e737a9-44b3-499c-83b9-8ec3dc58f40f",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -67088,8 +67066,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:9d89bd70-0f4b-4886-a0e3-bb783ffaeeef",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:b8df9c64-5df8-46ec-933a-84159e832735",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 76,
         "offset" : 0,
         "parameter" : [{
@@ -67522,8 +67500,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:9d89bd70-0f4b-4886-a0e3-bb783ffaeeef",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:b8df9c64-5df8-46ec-933a-84159e832735",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 76,
         "offset" : 0,
         "parameter" : [{
@@ -67956,8 +67934,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3732bf02-c978-471e-adfb-4cd0bdb6fa50",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:bd97e90e-aea2-4ee1-9cbe-571db3f3eead",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 76,
         "offset" : 0,
         "parameter" : [{
@@ -68390,8 +68368,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3732bf02-c978-471e-adfb-4cd0bdb6fa50",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:bd97e90e-aea2-4ee1-9cbe-571db3f3eead",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 76,
         "offset" : 0,
         "parameter" : [{
@@ -68824,8 +68802,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:ac0e6983-84d5-486c-ae76-6d6447131934",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:17d10c5d-05b2-4e57-af1c-7f7619cdb0d4",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -68908,8 +68886,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:ac0e6983-84d5-486c-ae76-6d6447131934",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:17d10c5d-05b2-4e57-af1c-7f7619cdb0d4",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -68992,8 +68970,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:1f086f51-9510-4846-973c-16a0a067fa2c",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:4a15b331-84d2-4a6e-87e2-60eacfe424e3",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 70,
         "offset" : 0,
         "parameter" : [{
@@ -69396,8 +69374,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:1f086f51-9510-4846-973c-16a0a067fa2c",
-        "timestamp" : "2026-11-25T10:12:35-03:00",
+        "identifier" : "urn:uuid:4a15b331-84d2-4a6e-87e2-60eacfe424e3",
+        "timestamp" : "2026-11-30T10:44:08-03:00",
         "total" : 70,
         "offset" : 0,
         "parameter" : [{
@@ -69789,17 +69767,6 @@
       "status" : "active",
       "experimental" : false,
       "date" : "2022-05-23T09:26:09.8385573+00:00",
-      "contact" : [{
-        "name" : "Ministério da Saúde do Brasil",
-        "telecom" : [{
-          "system" : "url",
-          "value" : "http://www.saude.gov.br"
-        },
-        {
-          "system" : "email",
-          "value" : "cgiis.datasus@saude.gov.br"
-        }]
-      }],
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -69808,8 +69775,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b25ee188-4748-42d3-8484-66d4fe6f35b8",
-        "timestamp" : "2026-11-24T19:15:00.474Z",
+        "identifier" : "urn:uuid:8215a766-3347-412d-8eb7-23f61bb889e7",
+        "timestamp" : "2026-11-30T13:44:08.811Z",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -69866,17 +69833,6 @@
       "status" : "active",
       "experimental" : false,
       "date" : "2022-05-23T09:26:09.8385573+00:00",
-      "contact" : [{
-        "name" : "Ministério da Saúde do Brasil",
-        "telecom" : [{
-          "system" : "url",
-          "value" : "http://www.saude.gov.br"
-        },
-        {
-          "system" : "email",
-          "value" : "cgiis.datasus@saude.gov.br"
-        }]
-      }],
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -69885,8 +69841,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b25ee188-4748-42d3-8484-66d4fe6f35b8",
-        "timestamp" : "2026-11-24T19:15:00.474Z",
+        "identifier" : "urn:uuid:8215a766-3347-412d-8eb7-23f61bb889e7",
+        "timestamp" : "2026-11-30T13:44:08.811Z",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
