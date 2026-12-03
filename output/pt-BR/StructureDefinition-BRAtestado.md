@@ -69,7 +69,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRAtestado.csv),
   "name" : "BRAtestado",
   "title" : "Atestado Digital",
   "status" : "active",
-  "date" : "2026-11-30T10:41:34-03:00",
+  "date" : "2026-12-03T11:57:30-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",

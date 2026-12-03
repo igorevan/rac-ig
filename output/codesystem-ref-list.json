@@ -129,8 +129,8 @@
     "oids" : ["2.16.840.1.113883.4.642.4.112"],
     "uses" : {
     },
-    "ValueSet-BREstadoAtestado.html" : "Status do atestado",
-    "ValueSet-BREstadoSolicitacao-1.0.html" : "Estado da Solicitação"
+    "ValueSet-BREstadoSolicitacao-1.0.html" : "Estado da Solicitação",
+    "ValueSet-BREstadoAtestado.html" : "Status do atestado"
   },
   {
     "url" : "http://loinc.org",
@@ -604,8 +604,8 @@
     "description" : "Code System utilizado para definir a unidade de medida de um medicamento prescrito, para consumo ou especificação do fabricante.",
     "uses" : {
     },
-    "ValueSet-BRUnidadeMedidaMedicamento.html" : "Unidade de Medida de Medicamento",
-    "ValueSet-BRUnidadeConsumo.html" : "Unidade de Consumo"
+    "ValueSet-BRUnidadeConsumo.html" : "Unidade de Consumo",
+    "ValueSet-BRUnidadeMedidaMedicamento.html" : "Unidade de Medida de Medicamento"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/CodeSystem/BRUnidadeTempo",

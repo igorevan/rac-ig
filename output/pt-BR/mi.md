@@ -233,7 +233,7 @@ Público-alvo proposto pelo RAC:
 * Entrada com erro
  | Mais usado para procedimentos médicos de saúde | [Estado do Evento](ValueSet-BREstadoEvento-1.0.md) | [Procedimento Realizado](StructureDefinition-BRProcedimentoRealizado-1.0.md) |
 | 3 | [0..1] | Resultado ou observações do procedimento | Texto livre |  |  | [Procedimento Realizado](StructureDefinition-BRProcedimentoRealizado-1.0.md) |
-| 1 | [1..1] | Prescrição no atendimento | Seção |  |  | [Registro de Prescrição de Medicamento](StructureDefinition-BRRegistroPrescricaoMedicamento.md) |
+| 1 | [0..1] | Prescrição no atendimento | Seção |  |  | [Registro de Prescrição de Medicamento](StructureDefinition-BRRegistroPrescricaoMedicamento.md) |
 | 2 | [0..1] | Medicamentos prescritos no atendimento (não estruturado) |  |  |  | [Prescrição de Medicamento](StructureDefinition-BRPrescricaoMedicamento.md) |
 | 3 | [1..1] | Descrição da prescrição | Texto livre | Descrição da prescrição de medicamentos de forma livre, em texto, podendo ter vários medicamentos no mesmo texto. O profissional prescritor deverá descrever todos os campos necessários a uma prescrição, entre outros elementos relevantes. |  | [Prescrição de Medicamento](StructureDefinition-BRPrescricaoMedicamento.md) |
 | 2 | [0..1] | Medicamentos prescritos no atendimento (estruturado) |  |  |  | [Prescrição de Medicamento](StructureDefinition-BRPrescricaoMedicamento.md) |
