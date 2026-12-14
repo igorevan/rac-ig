@@ -81,10 +81,10 @@
     "sources" : ["2.16.840.1.113883.4.642.3.141"],
     "uses" : {
     },
-    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
     "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "Problema / Diagnóstico"
+    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "Problema / Diagnóstico",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/care-plan-activity-kind",
@@ -98,8 +98,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.145"],
     "uses" : {
     },
-    "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados"
+    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
+    "StructureDefinition-BRAtestado.html" : "Atestado Digital"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/care-plan-activity-outcome",
@@ -113,8 +113,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.149"],
     "uses" : {
     },
-    "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados"
+    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
+    "StructureDefinition-BRAtestado.html" : "Atestado Digital"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/care-plan-activity-status",
@@ -170,8 +170,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.232"],
     "uses" : {
     },
-    "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados"
+    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
+    "StructureDefinition-BRAtestado.html" : "Atestado Digital"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/composition-attestation-mode",
@@ -185,8 +185,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.238"],
     "uses" : {
     },
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento"
   },
   {
@@ -215,8 +215,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.161"],
     "uses" : {
     },
-    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado"
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-severity",
@@ -290,8 +290,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.5"],
     "uses" : {
     },
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/days-of-week",
@@ -306,9 +306,9 @@
     "uses" : {
     },
     "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRLocalAtendimento-1.0.html" : "Local de Atendimento",
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
     "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRLocalAtendimento-1.0.html" : "Local de Atendimento"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/device-action",
@@ -364,8 +364,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.237"],
     "uses" : {
     },
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento"
   },
   {
@@ -394,8 +394,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.244"],
     "uses" : {
     },
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento"
   },
   {
@@ -497,8 +497,8 @@
     "uses" : {
     },
     "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/identifier-type",
@@ -512,18 +512,18 @@
     "sources" : ["2.16.840.1.113883.4.642.3.45"],
     "uses" : {
     },
-    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
+    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
+    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
     "StructureDefinition-BRAlergiaReacaoAdversa-1.0.html" : "Alergia ou Reação Adversa",
     "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
-    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
     "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
-    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
+    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
     "StructureDefinition-BRProblemaDiagnostico.html" : "Problema / Diagnóstico",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
@@ -537,18 +537,18 @@
     "sources" : ["2.16.840.1.113883.4.642.3.57"],
     "uses" : {
     },
-    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
+    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
+    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
     "StructureDefinition-BRAlergiaReacaoAdversa-1.0.html" : "Alergia ou Reação Adversa",
     "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
-    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
     "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
-    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
+    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
     "StructureDefinition-BRProblemaDiagnostico.html" : "Problema / Diagnóstico",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/languages",
@@ -562,21 +562,21 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
+    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
     "StructureDefinition-BRAlergiaReacaoAdversa-1.0.html" : "Alergia ou Reação Adversa",
     "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
+    "StructureDefinition-BRMedicamento.html" : "Medicamento",
+    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
     "StructureDefinition-BRProblemaDiagnostico.html" : "Problema / Diagnóstico",
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
     "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento",
     "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
-    "StructureDefinition-BRLocalAtendimento-1.0.html" : "Local de Atendimento",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
-    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
-    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
-    "StructureDefinition-BRMedicamento.html" : "Medicamento",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRLocalAtendimento-1.0.html" : "Local de Atendimento"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/list-empty-reason",
@@ -590,8 +590,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.322"],
     "uses" : {
     },
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento"
   },
   {
@@ -606,8 +606,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.318"],
     "uses" : {
     },
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento"
   },
   {
@@ -622,8 +622,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.324"],
     "uses" : {
     },
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento"
   },
   {
@@ -652,8 +652,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.328"],
     "uses" : {
     },
-    "StructureDefinition-BRLocalAtendimento-1.0.html" : "Local de Atendimento",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
+    "StructureDefinition-BRLocalAtendimento-1.0.html" : "Local de Atendimento"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/location-status",
@@ -696,8 +696,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.375"],
     "uses" : {
     },
-    "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados"
+    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
+    "StructureDefinition-BRAtestado.html" : "Atestado Digital"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/medicationrequest-category",
@@ -781,8 +781,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.403"],
     "uses" : {
     },
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-codes",
@@ -796,8 +796,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.396"],
     "uses" : {
     },
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-interpretation",
@@ -811,8 +811,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.399"],
     "uses" : {
     },
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-methods",
@@ -868,8 +868,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.427"],
     "uses" : {
     },
-    "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados"
+    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
+    "StructureDefinition-BRAtestado.html" : "Atestado Digital"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/procedure-followup",
@@ -968,8 +968,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.407"],
     "uses" : {
     },
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/referencerange-meaning",
@@ -983,8 +983,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.397"],
     "uses" : {
     },
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/request-priority",
@@ -1012,19 +1012,19 @@
     "sources" : ["2.16.840.1.113883.4.642.3.27"],
     "uses" : {
     },
-    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
+    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
     "StructureDefinition-BRAlergiaReacaoAdversa-1.0.html" : "Alergia ou Reação Adversa",
     "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "Problema / Diagnóstico",
-    "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento",
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
-    "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRProblemaDiagnostico.html" : "Problema / Diagnóstico",
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
+    "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/route-codes",
@@ -1096,8 +1096,8 @@
     "uses" : {
     },
     "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/v2-0092",
@@ -1137,8 +1137,8 @@
     "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActCode"],
     "uses" : {
     },
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento"
   },
   {
@@ -1181,8 +1181,8 @@
     "sources" : ["2.16.840.1.113883.1.11.10228"],
     "uses" : {
     },
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento"
   },
   {
@@ -1346,8 +1346,8 @@
     "systems" : ["http://hl7.org/fhir/composition-status"],
     "uses" : {
     },
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
-    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados"
+    "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoEvento-1.0",
@@ -1371,8 +1371,8 @@
     "systems" : ["http://hl7.org/fhir/observation-status"],
     "uses" : {
     },
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0",
@@ -1470,16 +1470,16 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRJustificativaIndividuoNaoIdentificado"],
     "uses" : {
     },
-    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
-    "StructureDefinition-BRAlergiaReacaoAdversa-1.0.html" : "Alergia ou Reação Adversa",
-    "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
     "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
+    "StructureDefinition-BRAlergiaReacaoAdversa-1.0.html" : "Alergia ou Reação Adversa",
+    "StructureDefinition-BRAtestado.html" : "Atestado Digital",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
     "StructureDefinition-BRProblemaDiagnostico.html" : "Problema / Diagnóstico",
-    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRLocalAfericao-1.0",
@@ -1503,9 +1503,9 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial"],
     "uses" : {
     },
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
-    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial"
+    "StructureDefinition-BRContatoAssistencial-1.0.html" : "Contato Assistencial",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRModalidadeTelessaude",
@@ -1666,16 +1666,16 @@
     "systems" : ["http://hl7.org/fhir/administrative-gender"],
     "uses" : {
     },
-    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
-    "StructureDefinition-BRAlergiaReacaoAdversa-1.0.html" : "Alergia ou Reação Adversa",
-    "StructureDefinition-BRAtestado.html" : "Atestado Digital",
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
-    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
     "StructureDefinition-BRPlanoCuidados-1.0.html" : "Plano de Cuidados",
+    "StructureDefinition-BRAlergiaReacaoAdversa-1.0.html" : "Alergia ou Reação Adversa",
+    "StructureDefinition-BRAtestado.html" : "Atestado Digital",
+    "StructureDefinition-BRProcedimentoRealizado-1.0.html" : "Procedimento Realizado",
+    "StructureDefinition-BRCID10Avaliado-1.0.html" : "CID10 Avaliado",
     "StructureDefinition-BRProblemaDiagnostico.html" : "Problema / Diagnóstico",
-    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRIndividuoNaoIdentificado-1.0.html" : "Informações Complementares de Indivíduos Não Identificados"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRTerminologiaMedicamento",
@@ -1724,8 +1724,8 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento"],
     "uses" : {
     },
-    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRConjuntoMinimoDados-1.1.html" : "Conjunto Mínimo de Dados",
+    "StructureDefinition-BRRegistroAtendimentoClinico.html" : "Registro de Atendimento Clínico",
     "StructureDefinition-BRRegistroPrescricaoMedicamento.html" : "Registro de Prescrição de Medicamento"
   },
   {
@@ -1752,8 +1752,8 @@
     "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoObservacao"],
     "uses" : {
     },
-    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva",
-    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada"
+    "StructureDefinition-BRMedidaObservada.html" : "Medida Observada",
+    "StructureDefinition-BRObservacaoDescritiva-1.0.html" : "Observação Descritiva"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRTipoSubstanciaUso-1.0",
@@ -1774,8 +1774,8 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRTurno"],
     "uses" : {
     },
-    "StructureDefinition-BRTurno.html" : "Turno",
-    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento"
+    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
+    "StructureDefinition-BRTurno.html" : "Turno"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRUnidadeConsumo",
@@ -1811,8 +1811,8 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRUnidadeTempo"],
     "uses" : {
     },
-    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento",
-    "StructureDefinition-BRIntervaloDoses.html" : "Intervalo de Doses"
+    "StructureDefinition-BRIntervaloDoses.html" : "Intervalo de Doses",
+    "StructureDefinition-BRPrescricaoMedicamento.html" : "Prescrição de Medicamento"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRViaAdministracao-1.0",

@@ -55,7 +55,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRCodigoSerialMe
   "name" : "BRCodigoSerialMedicamento",
   "title" : "Código Serial de Medicamento",
   "status" : "active",
-  "date" : "2026-12-11T17:00:27-03:00",
+  "date" : "2026-12-14T09:03:04-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",

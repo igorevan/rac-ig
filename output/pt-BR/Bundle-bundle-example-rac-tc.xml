@@ -13,10 +13,10 @@
   <type value="document"/>
   <timestamp value="2022-05-09T18:11:19.005486Z"/>
   <entry>
-    <fullUrl value="urn:uuid:transient-0"/>
+    <fullUrl value="urn:uuid:c00ecc54-c916-4742-b1bf-1e4f3f923ec2"/>
     <resource>
       <Composition>
-        <id value="transient-0"/>
+        <id value="c00ecc54-c916-4742-b1bf-1e4f3f923ec2"/>
         <meta>
           <lastUpdated value="2022-05-09T17:28:34.132629Z"/>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRegistroAtendimentoClinico"/>
@@ -51,102 +51,102 @@
         <title value="Registro de Atendimento Clínico"/>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-1"/>
+            <reference value="urn:uuid:7db94a69-d121-4e3a-b1c5-3b29ebae2d33"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-2"/>
+            <reference value="urn:uuid:06c738c6-b2f4-4033-bc86-04a5dadd8c20"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-3"/>
+            <reference value="urn:uuid:678e0a9b-78a7-4a76-a2a5-44c909946959"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-6"/>
+            <reference value="urn:uuid:d1680430-c75a-47e4-9100-d3143c91d9e2"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-7"/>
+            <reference value="urn:uuid:af912e91-3dcd-43ff-95ef-b7714d485984"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-8"/>
+            <reference value="urn:uuid:3b67927b-ef7a-4200-adba-b97079af4838"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-9"/>
+            <reference value="urn:uuid:0fd5906a-8ddc-415a-8089-77f3ff8b791f"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-10"/>
+            <reference value="urn:uuid:59340d9a-db48-4c03-9249-b96e4ddc9720"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-11"/>
+            <reference value="urn:uuid:2a679e81-a31a-40fd-b56a-621f2b41bc85"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-12"/>
+            <reference value="urn:uuid:25870525-85b0-47a5-bfab-e966e1cb647f"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-13"/>
+            <reference value="urn:uuid:a6dc327a-c758-478c-a0fc-e2ef7257d494"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-14"/>
+            <reference value="urn:uuid:a6580f9e-8e31-435b-a822-42b97021ef39"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-15"/>
+            <reference value="urn:uuid:c5514b37-a6db-4bea-8b90-7b2bf96b151a"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-16"/>
+            <reference value="urn:uuid:c4b4db11-1e3d-42fb-95c6-413688979aa2"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-17"/>
+            <reference value="urn:uuid:98d75d94-1fd2-47cf-8486-d4cbd9cbaccb"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-18"/>
+            <reference value="urn:uuid:a3231380-8c09-4caf-a441-c62c0706459c"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-21"/>
+            <reference value="urn:uuid:23b1cb0b-2aaa-437b-b4c0-68d444abff75"/>
           </entry>
         </section>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-22"/>
+            <reference value="urn:uuid:74b56c5d-ab2e-42a3-b5ec-e4fc61273f0f"/>
           </entry>
         </section>
       </Composition>
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-1"/>
+    <fullUrl value="urn:uuid:7db94a69-d121-4e3a-b1c5-3b29ebae2d33"/>
     <resource>
       <Encounter>
-        <id value="transient-1"/>
+        <id value="7db94a69-d121-4e3a-b1c5-3b29ebae2d33"/>
         <meta>
           <lastUpdated value="2022-05-09T17:31:16.551205Z"/>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0"/>
@@ -205,11 +205,11 @@
           <end value="2022-05-09"/>
         </period>
         <reasonReference>
-          <reference value="urn:uuid:transient-4"/>
+          <reference value="urn:uuid:e2fc3d3b-d6b8-4d21-a1a5-4110b6e6a3e6"/>
         </reasonReference>
         <diagnosis>
           <condition>
-            <reference value="urn:uuid:transient-2"/>
+            <reference value="urn:uuid:06c738c6-b2f4-4033-bc86-04a5dadd8c20"/>
           </condition>
           <use>
             <coding>
@@ -229,7 +229,7 @@
                 </coding>
               </valueCodeableConcept>
             </extension>
-            <reference value="urn:uuid:transient-3"/>
+            <reference value="urn:uuid:678e0a9b-78a7-4a76-a2a5-44c909946959"/>
           </condition>
         </diagnosis>
         <hospitalization>
@@ -254,7 +254,7 @@
         </hospitalization>
         <location>
           <location>
-            <reference value="urn:uuid:transient-5"/>
+            <reference value="urn:uuid:d56d2712-b9b7-412f-a7f0-21c8249518a3"/>
           </location>
         </location>
         <serviceProvider>
@@ -267,10 +267,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-2"/>
+    <fullUrl value="urn:uuid:06c738c6-b2f4-4033-bc86-04a5dadd8c20"/>
     <resource>
       <Condition>
-        <id value="transient-2"/>
+        <id value="06c738c6-b2f4-4033-bc86-04a5dadd8c20"/>
         <meta>
           <lastUpdated value="2022-05-09T17:37:55.000322Z"/>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico"/>
@@ -307,10 +307,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-3"/>
+    <fullUrl value="urn:uuid:678e0a9b-78a7-4a76-a2a5-44c909946959"/>
     <resource>
       <Procedure>
-        <id value="transient-3"/>
+        <id value="678e0a9b-78a7-4a76-a2a5-44c909946959"/>
         <meta>
           <lastUpdated value="2022-05-09T17:39:08.701859Z"/>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProcedimentoRealizado-1.0"/>
@@ -369,10 +369,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-4"/>
+    <fullUrl value="urn:uuid:e2fc3d3b-d6b8-4d21-a1a5-4110b6e6a3e6"/>
     <resource>
       <Observation>
-        <id value="transient-4"/>
+        <id value="e2fc3d3b-d6b8-4d21-a1a5-4110b6e6a3e6"/>
         <meta>
           <lastUpdated value="2022-05-09T17:37:55.000322Z"/>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRObservacaoDescritiva-1.0"/>
@@ -397,10 +397,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-5"/>
+    <fullUrl value="urn:uuid:d56d2712-b9b7-412f-a7f0-21c8249518a3"/>
     <resource>
       <Location>
-        <id value="transient-5"/>
+        <id value="d56d2712-b9b7-412f-a7f0-21c8249518a3"/>
         <meta>
           <lastUpdated value="2022-05-09T17:37:55.000322Z"/>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLocalAtendimento-1.0"/>
@@ -413,10 +413,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-6"/>
+    <fullUrl value="urn:uuid:d1680430-c75a-47e4-9100-d3143c91d9e2"/>
     <resource>
       <Observation>
-        <id value="transient-6"/>
+        <id value="d1680430-c75a-47e4-9100-d3143c91d9e2"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"/>
         </meta>
@@ -451,10 +451,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-7"/>
+    <fullUrl value="urn:uuid:af912e91-3dcd-43ff-95ef-b7714d485984"/>
     <resource>
       <Observation>
-        <id value="transient-7"/>
+        <id value="af912e91-3dcd-43ff-95ef-b7714d485984"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"/>
         </meta>
@@ -475,10 +475,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-8"/>
+    <fullUrl value="urn:uuid:3b67927b-ef7a-4200-adba-b97079af4838"/>
     <resource>
       <Observation>
-        <id value="transient-8"/>
+        <id value="3b67927b-ef7a-4200-adba-b97079af4838"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"/>
         </meta>
@@ -495,10 +495,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-9"/>
+    <fullUrl value="urn:uuid:0fd5906a-8ddc-415a-8089-77f3ff8b791f"/>
     <resource>
       <Observation>
-        <id value="transient-9"/>
+        <id value="0fd5906a-8ddc-415a-8089-77f3ff8b791f"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"/>
         </meta>
@@ -531,10 +531,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-10"/>
+    <fullUrl value="urn:uuid:59340d9a-db48-4c03-9249-b96e4ddc9720"/>
     <resource>
       <Observation>
-        <id value="transient-10"/>
+        <id value="59340d9a-db48-4c03-9249-b96e4ddc9720"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"/>
         </meta>
@@ -555,10 +555,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-11"/>
+    <fullUrl value="urn:uuid:2a679e81-a31a-40fd-b56a-621f2b41bc85"/>
     <resource>
       <Observation>
-        <id value="transient-11"/>
+        <id value="2a679e81-a31a-40fd-b56a-621f2b41bc85"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"/>
         </meta>
@@ -579,10 +579,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-12"/>
+    <fullUrl value="urn:uuid:25870525-85b0-47a5-bfab-e966e1cb647f"/>
     <resource>
       <Observation>
-        <id value="transient-12"/>
+        <id value="25870525-85b0-47a5-bfab-e966e1cb647f"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"/>
         </meta>
@@ -625,10 +625,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-13"/>
+    <fullUrl value="urn:uuid:a6dc327a-c758-478c-a0fc-e2ef7257d494"/>
     <resource>
       <Observation>
-        <id value="transient-13"/>
+        <id value="a6dc327a-c758-478c-a0fc-e2ef7257d494"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"/>
         </meta>
@@ -661,10 +661,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-14"/>
+    <fullUrl value="urn:uuid:a6580f9e-8e31-435b-a822-42b97021ef39"/>
     <resource>
       <Observation>
-        <id value="transient-14"/>
+        <id value="a6580f9e-8e31-435b-a822-42b97021ef39"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"/>
         </meta>
@@ -683,10 +683,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-15"/>
+    <fullUrl value="urn:uuid:c5514b37-a6db-4bea-8b90-7b2bf96b151a"/>
     <resource>
       <Observation>
-        <id value="transient-15"/>
+        <id value="c5514b37-a6db-4bea-8b90-7b2bf96b151a"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"/>
         </meta>
@@ -705,10 +705,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-16"/>
+    <fullUrl value="urn:uuid:c4b4db11-1e3d-42fb-95c6-413688979aa2"/>
     <resource>
       <Observation>
-        <id value="transient-16"/>
+        <id value="c4b4db11-1e3d-42fb-95c6-413688979aa2"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"/>
         </meta>
@@ -730,10 +730,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-17"/>
+    <fullUrl value="urn:uuid:98d75d94-1fd2-47cf-8486-d4cbd9cbaccb"/>
     <resource>
       <AllergyIntolerance>
-        <id value="transient-17"/>
+        <id value="98d75d94-1fd2-47cf-8486-d4cbd9cbaccb"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAlergiaReacaoAdversa-1.0"/>
         </meta>
@@ -773,10 +773,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-18"/>
+    <fullUrl value="urn:uuid:a3231380-8c09-4caf-a441-c62c0706459c"/>
     <resource>
       <Composition>
-        <id value="transient-18"/>
+        <id value="a3231380-8c09-4caf-a441-c62c0706459c"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRegistroPrescricaoMedicamento"/>
         </meta>
@@ -804,17 +804,17 @@
         <title value="Registro de Prescrição de Medicamento"/>
         <section>
           <entry>
-            <reference value="urn:uuid:transient-19"/>
+            <reference value="urn:uuid:d55e0b57-6764-43f4-b405-9ea170b4a36d"/>
           </entry>
         </section>
       </Composition>
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-19"/>
+    <fullUrl value="urn:uuid:d55e0b57-6764-43f4-b405-9ea170b4a36d"/>
     <resource>
       <MedicationRequest>
-        <id value="transient-19"/>
+        <id value="d55e0b57-6764-43f4-b405-9ea170b4a36d"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPrescricaoMedicamento"/>
         </meta>
@@ -822,7 +822,7 @@
         <status value="completed"/>
         <intent value="order"/>
         <medicationReference>
-          <reference value="urn:uuid:transient-20"/>
+          <reference value="urn:uuid:08a36392-efd8-4850-9df7-8c632d58ac82"/>
         </medicationReference>
         <subject>
           <identifier>
@@ -903,10 +903,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-20"/>
+    <fullUrl value="urn:uuid:08a36392-efd8-4850-9df7-8c632d58ac82"/>
     <resource>
       <Medication>
-        <id value="transient-20"/>
+        <id value="08a36392-efd8-4850-9df7-8c632d58ac82"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedicamento"/>
         </meta>
@@ -928,10 +928,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-21"/>
+    <fullUrl value="urn:uuid:23b1cb0b-2aaa-437b-b4c0-68d444abff75"/>
     <resource>
       <CarePlan>
-        <id value="transient-21"/>
+        <id value="23b1cb0b-2aaa-437b-b4c0-68d444abff75"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPlanoCuidados-1.0"/>
         </meta>
@@ -949,10 +949,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-22"/>
+    <fullUrl value="urn:uuid:74b56c5d-ab2e-42a3-b5ec-e4fc61273f0f"/>
     <resource>
       <CarePlan>
-        <id value="transient-22"/>
+        <id value="74b56c5d-ab2e-42a3-b5ec-e4fc61273f0f"/>
         <meta>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAtestado"/>
         </meta>
@@ -972,7 +972,7 @@
           </identifier>
         </subject>
         <addresses>
-          <reference value="urn:uuid:transient-23"/>
+          <reference value="urn:uuid:3e4c9a13-9c67-4417-a4aa-47229d7220ae"/>
         </addresses>
         <activity>
           <detail>
@@ -990,10 +990,10 @@
     </resource>
   </entry>
   <entry>
-    <fullUrl value="urn:uuid:transient-23"/>
+    <fullUrl value="urn:uuid:3e4c9a13-9c67-4417-a4aa-47229d7220ae"/>
     <resource>
       <Condition>
-        <id value="transient-23"/>
+        <id value="3e4c9a13-9c67-4417-a4aa-47229d7220ae"/>
         <meta>
           <lastUpdated value="2022-05-09T17:37:55.000322Z"/>
           <profile value="http://www.saude.gov.br/fhir/r4/StructureDefinition/BRCID10Avaliado-1.0"/>

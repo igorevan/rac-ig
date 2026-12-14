@@ -20,10 +20,10 @@
   "type" : "document",
   "timestamp" : "2022-05-09T18:11:19.005486Z",
   "entry" : [{
-    "fullUrl" : "urn:uuid:transient-0",
+    "fullUrl" : "urn:uuid:c00ecc54-c916-4742-b1bf-1e4f3f923ec2",
     "resource" : {
       "resourceType" : "Composition",
-      "id" : "transient-0",
+      "id" : "c00ecc54-c916-4742-b1bf-1e4f3f923ec2",
       "meta" : {
         "lastUpdated" : "2022-05-09T17:28:34.132629Z",
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRegistroAtendimentoClinico"]
@@ -57,101 +57,101 @@
       "title" : "Registro de Atendimento Clínico",
       "section" : [{
         "entry" : [{
-          "reference" : "urn:uuid:transient-1"
+          "reference" : "urn:uuid:7db94a69-d121-4e3a-b1c5-3b29ebae2d33"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-2"
+          "reference" : "urn:uuid:06c738c6-b2f4-4033-bc86-04a5dadd8c20"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-3"
+          "reference" : "urn:uuid:678e0a9b-78a7-4a76-a2a5-44c909946959"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-6"
+          "reference" : "urn:uuid:d1680430-c75a-47e4-9100-d3143c91d9e2"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-7"
+          "reference" : "urn:uuid:af912e91-3dcd-43ff-95ef-b7714d485984"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-8"
+          "reference" : "urn:uuid:3b67927b-ef7a-4200-adba-b97079af4838"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-9"
+          "reference" : "urn:uuid:0fd5906a-8ddc-415a-8089-77f3ff8b791f"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-10"
+          "reference" : "urn:uuid:59340d9a-db48-4c03-9249-b96e4ddc9720"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-11"
+          "reference" : "urn:uuid:2a679e81-a31a-40fd-b56a-621f2b41bc85"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-12"
+          "reference" : "urn:uuid:25870525-85b0-47a5-bfab-e966e1cb647f"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-13"
+          "reference" : "urn:uuid:a6dc327a-c758-478c-a0fc-e2ef7257d494"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-14"
+          "reference" : "urn:uuid:a6580f9e-8e31-435b-a822-42b97021ef39"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-15"
+          "reference" : "urn:uuid:c5514b37-a6db-4bea-8b90-7b2bf96b151a"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-16"
+          "reference" : "urn:uuid:c4b4db11-1e3d-42fb-95c6-413688979aa2"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-17"
+          "reference" : "urn:uuid:98d75d94-1fd2-47cf-8486-d4cbd9cbaccb"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-18"
+          "reference" : "urn:uuid:a3231380-8c09-4caf-a441-c62c0706459c"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-21"
+          "reference" : "urn:uuid:23b1cb0b-2aaa-437b-b4c0-68d444abff75"
         }]
       },
       {
         "entry" : [{
-          "reference" : "urn:uuid:transient-22"
+          "reference" : "urn:uuid:74b56c5d-ab2e-42a3-b5ec-e4fc61273f0f"
         }]
       }]
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-1",
+    "fullUrl" : "urn:uuid:7db94a69-d121-4e3a-b1c5-3b29ebae2d33",
     "resource" : {
       "resourceType" : "Encounter",
-      "id" : "transient-1",
+      "id" : "7db94a69-d121-4e3a-b1c5-3b29ebae2d33",
       "meta" : {
         "lastUpdated" : "2022-05-09T17:31:16.551205Z",
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0"]
@@ -211,11 +211,11 @@
         "end" : "2022-05-09"
       },
       "reasonReference" : [{
-        "reference" : "urn:uuid:transient-4"
+        "reference" : "urn:uuid:e2fc3d3b-d6b8-4d21-a1a5-4110b6e6a3e6"
       }],
       "diagnosis" : [{
         "condition" : {
-          "reference" : "urn:uuid:transient-2"
+          "reference" : "urn:uuid:06c738c6-b2f4-4033-bc86-04a5dadd8c20"
         },
         "use" : {
           "coding" : [{
@@ -236,7 +236,7 @@
               }]
             }
           }],
-          "reference" : "urn:uuid:transient-3"
+          "reference" : "urn:uuid:678e0a9b-78a7-4a76-a2a5-44c909946959"
         }
       }],
       "hospitalization" : {
@@ -262,7 +262,7 @@
       },
       "location" : [{
         "location" : {
-          "reference" : "urn:uuid:transient-5"
+          "reference" : "urn:uuid:d56d2712-b9b7-412f-a7f0-21c8249518a3"
         }
       }],
       "serviceProvider" : {
@@ -274,10 +274,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-2",
+    "fullUrl" : "urn:uuid:06c738c6-b2f4-4033-bc86-04a5dadd8c20",
     "resource" : {
       "resourceType" : "Condition",
-      "id" : "transient-2",
+      "id" : "06c738c6-b2f4-4033-bc86-04a5dadd8c20",
       "meta" : {
         "lastUpdated" : "2022-05-09T17:37:55.000322Z",
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico"]
@@ -312,10 +312,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-3",
+    "fullUrl" : "urn:uuid:678e0a9b-78a7-4a76-a2a5-44c909946959",
     "resource" : {
       "resourceType" : "Procedure",
-      "id" : "transient-3",
+      "id" : "678e0a9b-78a7-4a76-a2a5-44c909946959",
       "meta" : {
         "lastUpdated" : "2022-05-09T17:39:08.701859Z",
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProcedimentoRealizado-1.0"]
@@ -374,10 +374,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-4",
+    "fullUrl" : "urn:uuid:e2fc3d3b-d6b8-4d21-a1a5-4110b6e6a3e6",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-4",
+      "id" : "e2fc3d3b-d6b8-4d21-a1a5-4110b6e6a3e6",
       "meta" : {
         "lastUpdated" : "2022-05-09T17:37:55.000322Z",
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRObservacaoDescritiva-1.0"]
@@ -400,10 +400,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-5",
+    "fullUrl" : "urn:uuid:d56d2712-b9b7-412f-a7f0-21c8249518a3",
     "resource" : {
       "resourceType" : "Location",
-      "id" : "transient-5",
+      "id" : "d56d2712-b9b7-412f-a7f0-21c8249518a3",
       "meta" : {
         "lastUpdated" : "2022-05-09T17:37:55.000322Z",
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLocalAtendimento-1.0"]
@@ -414,10 +414,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-6",
+    "fullUrl" : "urn:uuid:d1680430-c75a-47e4-9100-d3143c91d9e2",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-6",
+      "id" : "d1680430-c75a-47e4-9100-d3143c91d9e2",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"]
       },
@@ -451,10 +451,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-7",
+    "fullUrl" : "urn:uuid:af912e91-3dcd-43ff-95ef-b7714d485984",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-7",
+      "id" : "af912e91-3dcd-43ff-95ef-b7714d485984",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"]
       },
@@ -473,10 +473,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-8",
+    "fullUrl" : "urn:uuid:3b67927b-ef7a-4200-adba-b97079af4838",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-8",
+      "id" : "3b67927b-ef7a-4200-adba-b97079af4838",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"]
       },
@@ -491,10 +491,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-9",
+    "fullUrl" : "urn:uuid:0fd5906a-8ddc-415a-8089-77f3ff8b791f",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-9",
+      "id" : "0fd5906a-8ddc-415a-8089-77f3ff8b791f",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"]
       },
@@ -525,10 +525,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-10",
+    "fullUrl" : "urn:uuid:59340d9a-db48-4c03-9249-b96e4ddc9720",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-10",
+      "id" : "59340d9a-db48-4c03-9249-b96e4ddc9720",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"]
       },
@@ -547,10 +547,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-11",
+    "fullUrl" : "urn:uuid:2a679e81-a31a-40fd-b56a-621f2b41bc85",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-11",
+      "id" : "2a679e81-a31a-40fd-b56a-621f2b41bc85",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"]
       },
@@ -569,10 +569,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-12",
+    "fullUrl" : "urn:uuid:25870525-85b0-47a5-bfab-e966e1cb647f",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-12",
+      "id" : "25870525-85b0-47a5-bfab-e966e1cb647f",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"]
       },
@@ -615,10 +615,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-13",
+    "fullUrl" : "urn:uuid:a6dc327a-c758-478c-a0fc-e2ef7257d494",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-13",
+      "id" : "a6dc327a-c758-478c-a0fc-e2ef7257d494",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"]
       },
@@ -649,10 +649,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-14",
+    "fullUrl" : "urn:uuid:a6580f9e-8e31-435b-a822-42b97021ef39",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-14",
+      "id" : "a6580f9e-8e31-435b-a822-42b97021ef39",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"]
       },
@@ -669,10 +669,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-15",
+    "fullUrl" : "urn:uuid:c5514b37-a6db-4bea-8b90-7b2bf96b151a",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-15",
+      "id" : "c5514b37-a6db-4bea-8b90-7b2bf96b151a",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"]
       },
@@ -689,10 +689,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-16",
+    "fullUrl" : "urn:uuid:c4b4db11-1e3d-42fb-95c6-413688979aa2",
     "resource" : {
       "resourceType" : "Observation",
-      "id" : "transient-16",
+      "id" : "c4b4db11-1e3d-42fb-95c6-413688979aa2",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"]
       },
@@ -712,10 +712,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-17",
+    "fullUrl" : "urn:uuid:98d75d94-1fd2-47cf-8486-d4cbd9cbaccb",
     "resource" : {
       "resourceType" : "AllergyIntolerance",
-      "id" : "transient-17",
+      "id" : "98d75d94-1fd2-47cf-8486-d4cbd9cbaccb",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAlergiaReacaoAdversa-1.0"]
       },
@@ -753,10 +753,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-18",
+    "fullUrl" : "urn:uuid:a3231380-8c09-4caf-a441-c62c0706459c",
     "resource" : {
       "resourceType" : "Composition",
-      "id" : "transient-18",
+      "id" : "a3231380-8c09-4caf-a441-c62c0706459c",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRegistroPrescricaoMedicamento"]
       },
@@ -783,23 +783,23 @@
       "title" : "Registro de Prescrição de Medicamento",
       "section" : [{
         "entry" : [{
-          "reference" : "urn:uuid:transient-19"
+          "reference" : "urn:uuid:d55e0b57-6764-43f4-b405-9ea170b4a36d"
         }]
       }]
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-19",
+    "fullUrl" : "urn:uuid:d55e0b57-6764-43f4-b405-9ea170b4a36d",
     "resource" : {
       "resourceType" : "MedicationRequest",
-      "id" : "transient-19",
+      "id" : "d55e0b57-6764-43f4-b405-9ea170b4a36d",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPrescricaoMedicamento"]
       },
       "status" : "completed",
       "intent" : "order",
       "medicationReference" : {
-        "reference" : "urn:uuid:transient-20"
+        "reference" : "urn:uuid:08a36392-efd8-4850-9df7-8c632d58ac82"
       },
       "subject" : {
         "identifier" : {
@@ -883,10 +883,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-20",
+    "fullUrl" : "urn:uuid:08a36392-efd8-4850-9df7-8c632d58ac82",
     "resource" : {
       "resourceType" : "Medication",
-      "id" : "transient-20",
+      "id" : "08a36392-efd8-4850-9df7-8c632d58ac82",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedicamento"]
       },
@@ -906,10 +906,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-21",
+    "fullUrl" : "urn:uuid:23b1cb0b-2aaa-437b-b4c0-68d444abff75",
     "resource" : {
       "resourceType" : "CarePlan",
-      "id" : "transient-21",
+      "id" : "23b1cb0b-2aaa-437b-b4c0-68d444abff75",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPlanoCuidados-1.0"]
       },
@@ -925,10 +925,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-22",
+    "fullUrl" : "urn:uuid:74b56c5d-ab2e-42a3-b5ec-e4fc61273f0f",
     "resource" : {
       "resourceType" : "CarePlan",
-      "id" : "transient-22",
+      "id" : "74b56c5d-ab2e-42a3-b5ec-e4fc61273f0f",
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAtestado"]
       },
@@ -947,7 +947,7 @@
         }
       },
       "addresses" : [{
-        "reference" : "urn:uuid:transient-23"
+        "reference" : "urn:uuid:3e4c9a13-9c67-4417-a4aa-47229d7220ae"
       }],
       "activity" : [{
         "detail" : {
@@ -964,10 +964,10 @@
     }
   },
   {
-    "fullUrl" : "urn:uuid:transient-23",
+    "fullUrl" : "urn:uuid:3e4c9a13-9c67-4417-a4aa-47229d7220ae",
     "resource" : {
       "resourceType" : "Condition",
-      "id" : "transient-23",
+      "id" : "3e4c9a13-9c67-4417-a4aa-47229d7220ae",
       "meta" : {
         "lastUpdated" : "2022-05-09T17:37:55.000322Z",
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRCID10Avaliado-1.0"]
