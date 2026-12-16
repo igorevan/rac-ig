@@ -129,8 +129,8 @@
     "oids" : ["2.16.840.1.113883.4.642.4.112"],
     "uses" : {
     },
-    "ValueSet-BREstadoSolicitacao-1.0.html" : "Estado da Solicitação",
-    "ValueSet-BREstadoAtestado.html" : "Status do atestado"
+    "ValueSet-BREstadoAtestado.html" : "Status do atestado",
+    "ValueSet-BREstadoSolicitacao-1.0.html" : "Estado da Solicitação"
   },
   {
     "url" : "http://loinc.org",
@@ -141,10 +141,10 @@
     "description" : "This is a place holder for the code system which is fully supported through internal means (not by this code system)",
     "uses" : {
     },
-    "ValueSet-BRTipoObservacao-1.0.html" : "Tipo de Observação",
+    "ValueSet-BRPosicaoIndividuo.html" : "Posição do Indivíduo",
     "ValueSet-BROrigemMedida.html" : "Origem de Medição",
     "ValueSet-RoupasUsadasMedicao.html" : "Roupas Usadas na Medição",
-    "ValueSet-BRPosicaoIndividuo.html" : "Posição do Indivíduo"
+    "ValueSet-BRTipoObservacao-1.0.html" : "Tipo de Observação"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",

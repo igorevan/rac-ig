@@ -2,8 +2,8 @@ RACRNDSIG : Validation Results
 =========================================
 
 err = 6, warn = 0, info = 0, broken links = 0
-IG Publisher Version: 3.0.11
-Generated Mon Dec 14 09:07:06 BRT 2026. FHIR version 4.0.1 for br.gov.saude.rac.fhir#1.0.0 (canonical = https://fhir.saude.gov.br/rac)
+IG Publisher Version: 3.0.11 Out of date - current version is null
+Generated Wed Dec 16 11:07:37 BRT 2026. FHIR version 4.0.1 for br.gov.saude.rac.fhir#1.0.0 (canonical = https://fhir.saude.gov.br/rac)
  Build Errors : 0 / 0 / 0
  /home/igor/rac-ig/input/examples/Example-Bundle-RAC-Completo : 0 / 2 / 7
  /home/igor/rac-ig/input/examples/Example-Bundle-RAC-Completo-IndividuoNaoIdentificado : 2 / 2 / 12
